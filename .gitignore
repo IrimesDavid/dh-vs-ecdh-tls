@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local TLS material
+/tls/certs/*.key
+/tls/certs/*.pem
+/tls/certs/*.crt
+
+# Generated experiment output
+/captures/*.pcap
+/captures/*.pcapng
+/data/*.csv
+/data/*.json
+/plots/*.png
+
+# Internal Checklist
+implementation_checklist.md

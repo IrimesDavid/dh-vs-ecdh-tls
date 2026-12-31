@@ -1,0 +1,4 @@
+# Direct project dependencies (pinned for reproducible setup)
+python==3.14.7
+matplotlib==3.11.2
+pytest==9.2.0
